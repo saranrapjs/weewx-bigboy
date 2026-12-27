@@ -51,7 +51,10 @@ yesterday morning#slurp
 		<article>
 		<main>
 		<header>
-			<img width="481" height="100" src="https://bigboy.us/other/bigboyweather.png" alt="Big Boy Weather" />
+			<picture>
+		    <source srcset="https://bigboy.us/other/bigboyweather-white.png" media="(prefers-color-scheme: dark)">
+				<img width="481" height="100" src="https://bigboy.us/other/bigboyweather.png" alt="Big Boy Weather" />
+			</picture>
 			<div class='station-name'>$station.location</div>
 			<div class='station-time'>Last updated: $current.dateTime | <a href="https://regexking.info/categories/big-boy-weather.html">weather log</a></div>
 		</header>

@@ -1,3 +1,18 @@
+:root {
+  --text-color: rgb(186, 186, 186);
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+  	background: rgb(40, 16, 40);
+  	color: var(--text-color);
+  }
+  a {
+  	color: var(--text-color);
+  }
+}
+
+
 @font-face {
 	font-family: "Inconsolata";
 	font-style: normal;
@@ -14,13 +29,6 @@
 }
 body {
 	font-family: "Inconsolata", monospace;
-}
-
-.metric-units {
-	/*vertical-align: super*/
-}
-
-.metrics {
 }
 
 .metric {
@@ -157,12 +165,12 @@ article {
 }
 
 .images-selector > label {
-	color: black;
+	color: var(--text-color);
 	cursor: pointer;
 }
 
 .images-selector > label:has(input:checked) {
-	color: black;
+	color: var(--text-color);
 	text-decoration: none;
 	font-weight: bold;
 }
